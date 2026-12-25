@@ -1,0 +1,159 @@
+html,body{margin:0;min-height:100%;background:#090b0d;color-scheme:dark;-webkit-text-size-adjust:100%}
+body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);background-image:radial-gradient(#ffffff09 1px,transparent 1px);background-size:18px 18px;font-family:system-ui,sans-serif}
+#podhod-shell{padding:clamp(16px,5vh,48px) 0;container-type:inline-size}
+#podhod-app{
+  --pp-base:#101215;--pp-ink:#f5f6f7;
+  --pp-box:#1c1f24;--pp-muted:#aab0bb;
+  --pp-line:#32353b;--pp-input:#292d34;
+  --pp-action:#bbf75a;--pp-accent:#bcf965;
+  --pp-tint:#293123;--pp-on:#142006;
+  --pp-error:#ff9e92;--pp-radius:21px;
+  width:min(100%,416px);margin:0 auto;background:var(--pp-base);color:var(--pp-ink);
+  border:1px solid var(--pp-line);border-radius:29px;overflow:hidden;
+  padding:15px 16px 16px;box-shadow:0 12px 30px #0002;
+  font:500 15px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  text-align:left;letter-spacing:-.015em;font-variant-numeric:tabular-nums;
+  -webkit-tap-highlight-color:transparent;isolation:isolate
+}
+#podhod-app,#podhod-app *{box-sizing:border-box}
+#podhod-app :is(h1,h2,h3,p,form){margin:0;padding:0;color:inherit;line-height:1.28;font-family:inherit}
+#podhod-app :is(span,div,button,h1,h2,h3,p,li,b){overflow-wrap:anywhere;min-width:0}
+#podhod-app button,#podhod-app input{font-family:inherit;font-weight:600;letter-spacing:inherit;border:0;margin:0;color:inherit;min-width:0;box-shadow:none}
+#podhod-app button{appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;background:transparent;padding:0 8px;border-radius:12px;font-size:14px;line-height:1.25;text-align:center;touch-action:manipulation;cursor:pointer}
+#podhod-app button:active{opacity:.72}
+#podhod-app svg{display:block;flex:none}
+#podhod-app input{display:block;width:100%;height:44px;padding:0 10px;font-size:17px;border-radius:11px;background:var(--pp-input);caret-color:var(--pp-accent);font-variant-numeric:tabular-nums}
+#podhod-app input::placeholder{font-weight:500;opacity:.76;color:var(--pp-muted)}
+#podhod-app input:focus{box-shadow:inset 0 0 0 1.5px var(--pp-accent)}
+#podhod-app input[aria-invalid=true]{box-shadow:inset 0 0 0 1.5px var(--pp-error)}
+#podhod-app .pp-flex{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#podhod-app .pp-logo{display:flex;align-items:center;gap:7px;font:italic 1000 20px/1 "Arial Black","Segoe UI",Arial,sans-serif;letter-spacing:-1.1px}
+#podhod-app .pp-logo svg{color:var(--pp-accent)}
+#podhod-app .pp-switch{display:flex;background:var(--pp-input);border-radius:100px;padding:3px}
+#podhod-app .pp-switch button{border-radius:100px;min-height:31px;color:var(--pp-muted);font-size:13px;font-weight:650;padding:0 14px;position:relative}
+#podhod-app .pp-switch button[aria-pressed=true]{color:var(--pp-ink);background:var(--pp-box);box-shadow:0 1px 5px #0001}
+#podhod-app .pp-days{margin:15px 0 0;display:grid;grid-template-columns:var(--rail);background:var(--pp-box);padding:4px;gap:4px;border:1px solid var(--pp-line);border-radius:16px}
+#podhod-app .pp-days button{min-height:41px;padding:0 2px;color:var(--pp-muted);font-size:16px;white-space:nowrap;position:relative}
+#podhod-app .pp-days button[aria-pressed=true]{background:var(--pp-action);color:var(--pp-on);font-size:14px;font-weight:750}
+#podhod-app .pp-days button i{height:5px;width:5px;border-radius:50%;background:var(--pp-accent);position:absolute;top:7px;right:9px}
+#podhod-app .pp-back{font-size:14px;color:var(--pp-muted);padding:0;gap:4px}
+#podhod-app .pp-crumb{min-height:51px;gap:6px}
+#podhod-app .pp-count{font-size:13px;font-weight:600;color:var(--pp-muted);white-space:nowrap}
+#podhod-app .pp-paper{background:var(--pp-box);border-radius:var(--pp-radius);border:1px solid var(--pp-line);overflow:hidden}
+#podhod-app .pp-hero{position:relative;display:flex;flex-direction:column;justify-content:center;min-height:103px;padding:16px 99px 16px 17px;isolation:isolate}
+#podhod-app .pp-hero h1{font-size:22px;font-weight:740;line-height:1.12;letter-spacing:-.04em}
+#podhod-app .pp-desc{font-size:13px;color:var(--pp-muted);margin-top:7px;letter-spacing:0;font-weight:550}
+#podhod-app .pp-weights{position:absolute;width:135px;height:120px;top:50%;right:-24px;transform:translateY(-50%);z-index:-1;pointer-events:none}
+#podhod-app .pp-hint{margin:0 14px 1px;background:var(--pp-tint);color:var(--pp-accent);border-radius:11px;text-align:left;overflow:hidden}
+#podhod-app .pp-hint button{justify-content:flex-start;text-align:left;font-size:13px;gap:7px;width:100%;padding:8px 11px;min-height:40px}
+#podhod-app .pp-hint button svg:last-child{margin-left:auto}
+#podhod-app .pp-hint p{font-size:13px;line-height:1.45;color:var(--pp-ink);padding:0 12px 12px;font-weight:450}
+#podhod-app .pp-grid{display:grid;gap:8px;align-items:center;text-align:center;grid-template-columns:55px minmax(0,1fr) minmax(0,1fr);margin:8px 15px}
+#podhod-app .pp-grid.pp-prev{grid-template-columns:48px minmax(60px,.95fr) minmax(0,1fr) minmax(0,1fr)}
+#podhod-app .pp-grid input{text-align:center;font-size:18px;padding:0 3px;font-weight:650}
+#podhod-app .pp-labels{font-size:12px;line-height:1.2;color:var(--pp-muted);margin-top:17px;font-weight:550}
+#podhod-app .pp-set{margin:auto;display:inline-flex;align-items:center;justify-content:center;font-size:15px;font-weight:650;width:32px;height:32px;border-radius:50%;background:var(--pp-input)}
+#podhod-app .pp-ok{color:var(--pp-on);background:var(--pp-action)}
+#podhod-app .pp-last{font-size:12.5px;color:var(--pp-muted);line-height:1.15}
+#podhod-app .pp-last b{color:var(--pp-ink);font-weight:600}
+#podhod-app .pp-tools{display:flex;margin:14px 14px 4px;align-items:center;gap:5px;justify-content:space-between;border-top:1px solid var(--pp-line);padding:3px 0 2px}
+#podhod-app .pp-tools button{font-size:14px;padding:0 6px}
+#podhod-app .pp-tools button:first-child{color:var(--pp-accent)}
+#podhod-app .pp-tools button[data-pp="less"]{background:var(--pp-input);min-width:40px;border-radius:11px;min-height:36px;margin-right:auto}
+#podhod-app .pp-cta,#podhod-app .pp-secondary{width:100%;min-height:50px;border-radius:15px;padding:12px 14px;font-size:16px;font-weight:700;gap:8px}
+#podhod-app .pp-cta{color:var(--pp-on);background:var(--pp-action)}
+#podhod-app .pp-secondary{color:var(--pp-ink);background:var(--pp-box);border:1px solid var(--pp-line)}
+#podhod-app .pp-finish{width:100%;margin:7px 0 0;color:var(--pp-muted);font-size:14px}
+#podhod-app .pp-next{display:flex;gap:8px;margin-top:14px}
+#podhod-app .pp-next .pp-secondary{width:51px;flex-shrink:0}
+#podhod-app .pp-next .pp-cta{justify-content:space-between;padding-inline:16px;text-align:left;font-size:15px}
+#podhod-app .pp-head{display:flex;justify-content:space-between;align-items:center;gap:5px;margin:6px 0 8px}
+#podhod-app h2{font-size:19px;letter-spacing:-.035em;font-weight:720}
+#podhod-app h3{font-size:15px;font-weight:660}
+#podhod-app .pp-home{position:relative;isolation:isolate;overflow:hidden;margin:12px 0 10px}
+#podhod-app .pp-home .pp-hero{padding-left:2px;min-height:103px;padding-right:98px}
+#podhod-app .pp-home h1{font-size:26px}
+#podhod-app .pp-home .pp-weights{width:121px;right:-12px}
+#podhod-app .pp-head + .pp-paper{margin-bottom:20px}
+#podhod-app .pp-topgap{margin-top:22px}
+#podhod-app .pp-plain{padding:20px 10px;display:flex;gap:10px;align-items:center;justify-content:center;color:var(--pp-muted);font-size:14px}
+#podhod-app .pp-item{display:flex;justify-content:flex-start;align-items:center;gap:10px;width:100%;padding:12px;border-radius:0;text-align:left;min-height:56px;font-size:15px;font-weight:650;line-height:1.24}
+#podhod-app .pp-item+.pp-item,#podhod-app .pp-rec+.pp-rec{border-top:1px solid var(--pp-line)}
+#podhod-app .pp-item .pp-set{margin:0;flex:none;width:29px;height:29px;font-size:13px}
+#podhod-app .pp-item .pp-sub,#podhod-app .pp-sub{display:block;color:var(--pp-muted);font-size:13px;font-weight:500;line-height:1.35;margin-top:3px}
+#podhod-app .pp-grow{flex:1}
+#podhod-app .pp-item .pp-n{color:var(--pp-muted);font-size:13px;white-space:nowrap}
+#podhod-app .pp-item>svg{color:var(--pp-muted)}
+#podhod-app .pp-item .pp-full{color:var(--pp-accent)}
+#podhod-app .pp-prog{display:flex;gap:3px;margin:9px 0 16px}
+#podhod-app .pp-prog i{flex:1;height:4px;background:var(--pp-line);border-radius:6px}
+#podhod-app .pp-prog .done{background:var(--pp-accent)}
+#podhod-app .pp-stack{display:grid;gap:10px;margin-top:14px}
+#podhod-app .pp-form{padding:16px}
+#podhod-app .pp-form label{display:block;color:var(--pp-muted);font-size:13px}
+#podhod-app .pp-form input{margin-top:6px;color:var(--pp-ink);font-size:16px}
+#podhod-app .pp-form p,#podhod-app .pp-detail{margin-top:8px;font-size:14px;color:var(--pp-muted);line-height:1.45}
+#podhod-app .pp-form .pp-flex>label{flex:1}
+#podhod-app .pp-rec{padding:13px 15px}
+#podhod-app .pp-rec p{margin-top:5px;font-size:14px;color:var(--pp-muted);line-height:1.5}
+#podhod-app .pp-warn,#podhod-app #pp-alert{color:var(--pp-error);font-size:14px;margin-top:8px}
+#podhod-app #pp-alert:empty,#podhod-app .pp-warn:empty{display:none}
+#podhod-app .pp-save{color:var(--pp-accent);display:flex;align-items:center;gap:6px;font-size:14px;padding:13px 0 0}
+@container (max-width:375px){
+  #podhod-app{padding:12px 10px 10px;border-radius:21px}
+  #podhod-app .pp-hero{padding-left:12px;padding-right:84px;min-height:94px}
+  #podhod-app .pp-hero h1{font-size:20px}
+  #podhod-app .pp-weights{width:116px;right:-25px}
+  #podhod-app .pp-desc{font-size:12px}
+  #podhod-app .pp-days button[aria-pressed=true]{font-size:13px}
+  #podhod-app .pp-labels{font-size:11.5px}
+  #podhod-app .pp-grid{margin-inline:9px;gap:5px;grid-template-columns:48px 1fr 1fr}
+  #podhod-app .pp-grid.pp-prev{grid-template-columns:44px 60px 1fr 1fr}
+  #podhod-app .pp-hint,#podhod-app .pp-tools{margin-inline:9px}
+  #podhod-app .pp-hint button{padding-inline:8px;font-size:12.5px}
+  #podhod-app .pp-tools button{font-size:13px}
+  #podhod-app .pp-tools button:has(svg:only-child){padding:0 3px}
+  #podhod-app .pp-item{gap:7px;padding-inline:9px;font-size:14px}
+}
+@media(pointer:coarse){
+  #podhod-app .pp-switch button{min-height:38px;min-width:46px}
+  #podhod-app .pp-days button,#podhod-app .pp-hint button,#podhod-app .pp-tools button[data-pp="less"]{min-height:44px}
+}
+@media(max-width:500px){
+  html,body{background:#101215}
+  #podhod-shell{padding:0}
+  #podhod-app{width:100%;border-radius:0;border:0;box-shadow:none;padding-bottom:24px}
+}
+#podhod-app .pp-switch button{min-height:39px;font-size:14px;padding:0 12px}
+#podhod-app .pp-add{color:var(--pp-accent);padding:0 1px;gap:4px}
+#podhod-app .pp-line{display:flex;align-items:stretch}
+#podhod-app .pp-line .pp-item{flex:1;padding-right:2px;gap:9px}
+#podhod-app .pp-sort+.pp-sort{border-top:1px solid var(--pp-line)}
+#podhod-app .pp-grip{width:45px;padding:0;flex-shrink:0;cursor:grab;color:#9da6b1;touch-action:none;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
+#podhod-app .pp-grip svg{pointer-events:none;stroke-width:3.3}
+#podhod-app .pp-grip[aria-expanded=true]{color:var(--pp-action)}
+#podhod-app .pp-order-note{font-size:13px;font-weight:450;color:var(--pp-muted);margin:10px 2px 0}
+#podhod-app .pp-row-controls{display:flex;gap:4px;padding:0 8px 8px}
+#podhod-app .pp-row-controls button{flex:1;background:var(--pp-input);gap:4px;font-size:13px;padding:0 5px}
+#podhod-app .pp-row-controls button:last-child{flex:1.32}
+#podhod-app .pp-row-controls button:disabled{opacity:.42}
+#podhod-app .pp-dragging{isolation:isolate;overflow:visible;user-select:none;-webkit-user-select:none}
+#podhod-app .pp-dragging .pp-sort{position:relative;transition:transform 130ms ease;will-change:transform}
+#podhod-app .pp-dragging .pp-floating{z-index:3;transition:none;background:#293123;box-shadow:0 6px 16px #0006,inset 0 0 0 1.5px var(--pp-action);border-radius:12px}
+#podhod-app .pp-floating .pp-grip{color:var(--pp-action);cursor:grabbing}
+#podhod-app .pp-order .pp-line .pp-item:active{background:var(--pp-input)}
+#podhod-app #pp-status{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%)}
+#podhod-app #pp-alert{position:sticky;bottom:env(safe-area-inset-bottom);background:var(--pp-base);padding:10px}
+#podhod-app #install-info{margin-top:22px;border-top:1px solid var(--pp-line);padding:15px 3px 4px;color:var(--pp-muted);font-size:13px;line-height:1.55}
+#podhod-app #pp-offline{color:var(--pp-ink);font-weight:600}
+#podhod-app #pp-install summary{color:var(--pp-accent);padding:11px 0;cursor:pointer;font-size:14px}
+#podhod-app #pp-install p{line-height:1.55;margin-bottom:8px;font-weight:450}
+@media(display-mode:standalone){#pp-install{display:none}}
+@media(prefers-reduced-motion:reduce){#podhod-app .pp-dragging .pp-sort{transition:none}}
+@container (max-width:350px){
+  #podhod-app .pp-logo{font-size:18px;gap:4px}
+  #podhod-app .pp-logo svg{width:30px}
+  #podhod-app .pp-switch button{padding:0 10px}
+  #podhod-app .pp-line .pp-item{gap:6px;padding-left:9px}
+  #podhod-app .pp-row-controls button{gap:2px}
+}
